@@ -1,0 +1,25 @@
+{
+  "appName": "698影视",
+  "version": "1.0.0",
+  "announcement": "",
+  "parserServices": [
+    { "name": "本地解析服务", "url": "https://jx.xlycwl.com", "enabled": true },
+    { "name": "远程解析服务", "url": "https://hwjx.xysj.de5.net", "enabled": false }
+  ],
+  "videoSources": [
+    { "name": "官方资源", "url": "http://zy.jinchancaiji.com/api.php/provide/vod", "enabled": true },
+    { "name": "ikun资源", "url": "https://ikunapi.w1612.cc/api.php/provide/vod", "enabled": true },
+    { "name": "红牛资源", "url": "https://www.hongniuzy2.com/api.php/provide/vod", "enabled": true },
+    { "name": "量子资源", "url": "https://cj.lziapi.com/api.php/provide/vod", "enabled": true },
+    { "name": "金蝉资源", "url": "http://zy.jinchancaiji.com/api.php/provide/vod", "enabled": true },
+    { "name": "闪电资源", "url": "https://sdzyapi.com/api.php/provide/vod", "enabled": true },
+    { "name": "天空资源", "url": "https://api.tiankongapi.com/api.php/provide/vod", "enabled": true }
+  ],
+  "adConfig": {
+    "splash": true,
+    "banner": true,
+    "interstitial": true,
+    "reward": true
+  },
+  "updateUrl": ""
+}
