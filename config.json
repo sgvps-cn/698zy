@@ -1,7 +1,7 @@
 {
   "appName": "698影视",
   "version": "1.0.0",
-  "announcement": "",
+  "announcement": "698影视欢迎您！如果播放失败可以“我的”→“视频源”切换",
   "parserServices": [
     { "name": "本地解析服务", "url": "https://jx.xlycwl.com", "enabled": true },
     { "name": "远程解析服务", "url": "https://hwjx.xysj.de5.net", "enabled": false }
@@ -19,7 +19,13 @@
     "splash": true,
     "banner": true,
     "interstitial": true,
-    "reward": true
+    "reward": true,
+    "adpid": {
+      "splash": "",
+      "banner": "1493090671",
+      "interstitial": "1756747361",
+      "reward": "1608545981"
+    }
   },
   "updateUrl": ""
 }
